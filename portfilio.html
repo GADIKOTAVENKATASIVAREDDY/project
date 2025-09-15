@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gadikota Venkata Siva Reddy - Portfolio</title>
+    <link rel="stylesheet" href="stylesheet.css">
+    <!-- Inter Font from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+</head>
+<body class="antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 bg-gray-900 bg-opacity-80 backdrop-filter backdrop-blur-sm shadow-lg p-4">
+        <div class="container mx-auto flex justify-between items-center">
+            <!-- Brand/Name -->
+            <a href="#home" class="text-xl md:text-2xl font-bold text-white tracking-wide">
+                <!-- Gadikota Venkata Siva Reddy -->
+            </a>
+            
+            <!-- Navigation Links -->
+            <div class="flex space-x-4 sm:space-x-8 text-sm sm:text-base font-semibold">
+                <a href="#home" class="text-gray-300 hover:text-white transition-colors duration-200">Home</a>
+                <a href="#skills" class="text-gray-300 hover:text-white transition-colors duration-200">Skills</a>
+                <a href="#projects" class="text-gray-300 hover:text-white transition-colors duration-200">Projects</a>
+                <a href="#contact" class="text-gray-300 hover:text-white transition-colors duration-200">Contact</a>
+                <img src="siva.jpg" alt="siva" class="rounded-full w-8 h-8 md:w-20 md:h-20 object-cover border-4 border-gray-600 shadow-xl">
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Container -->
+    <div class="container mx-auto p-4 md:p-8">
+
+        <!-- Home Section (Hero) -->
+        <section id="home" class="flex flex-col md:flex-row items-center justify-center min-h-screen pt-16 md:pt-0 text-center md:text-left">
+            <div class="md:w-1/2 flex justify-center md:justify-end mb-8 md:mb-0 md:mr-16">
+                <!-- User's Photo -->
+                <!-- The image below is a placeholder. Please replace the 'src' attribute with the URL for your photo, like 'siva.jpg'. -->
+                <!-- <img src="siva.jpg" alt="siva" class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover border-4 border-gray-600 shadow-xl"> -->
+                 <img src="siva.jpg" alt="siva" class="rounded-full w-48 h-48 md:w-64 md:h-64 object-cover border-4 border-gray-600 shadow-xl">
+            </div>
+            <div class="md:w-1/2">
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-blue-400 leading-tight">
+                    Hello, I'm Siva.
+                </h1>
+                <p class="mt-4 text-xl sm:text-2xl font-light text-gray-300">
+                   Full Stack Developer
+                </p>
+                <p class="mt-6 max-w-xl text-base text-gray-400">
+                    With a strong foundation in modern web technologies, I build elegant, responsive, and performant websites. I am dedicated to creating engaging user experiences and transforming ideas into functional digital solutions.
+                </p>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-400 mb-12">My Skills</h2>
+            <div class="flex flex-wrap justify-center gap-6 md:gap-8">
+                <div class="bg-gray-800 rounded-xl p-4 sm:p-6 shadow-lg transform transition-transform hover:scale-105">
+                    <h3 class="text-xl font-semibold mb-2 text-white">Front-End Development</h3>
+                    <ul class="text-gray-400 text-sm list-disc pl-5 space-y-1">
+                        <li>HTML5 & CSS3</li>
+                        <li>JavaScript (ES6+)</li>
+                        <li>React.js</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-4 sm:p-6 shadow-lg transform transition-transform hover:scale-105">
+                    <h3 class="text-xl font-semibold mb-2 text-white">Frameworks & Libraries</h3>
+                    <ul class="text-gray-400 text-sm list-disc pl-5 space-y-1">
+                        <li>Tailwind CSS</li>
+                        <li>Bootstrap</li>
+                        <li>jQuery</li>
+                        <li>Node.js</li>
+                    </ul>
+                </div>
+                <div class="bg-gray-800 rounded-xl p-4 sm:p-6 shadow-lg transform transition-transform hover:scale-105">
+                    <h3 class="text-xl font-semibold mb-2 text-white">Design & Other Tools</h3>
+                    <ul class="text-gray-400 text-sm list-disc pl-5 space-y-1">
+                        <li>UI/UX Principles</li>
+                        <li>Git & GitHub</li>
+                        <li>Figma</li>
+                        <li>Problem Solving</li>
+                    </ul>
+                </div>
+                    
+                    <div class="bg-gray-800 rounded-xl p-4 sm:p-6 shadow-lg transform transition-transform hover:scale-105">
+                        <h3 class="text-xl font-semibold mb-2 text-white"> Known Languages </h3>
+                            <ul class="text-gray-400 text-sm list-disc pl-5 space-y-1">
+                                <li>C Programing</li>
+                                <li>C++ Programing</li>
+                                <li>Java Fullstack</li>
+                                <li>Python</li>
+
+                            </ul>
+
+                        
+                    </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-400 mb-12">My Projects</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <!-- Project Card 1 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg p-6 transform transition-transform hover:scale-105">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Project:portfilio</h3>
+                    <p class="text-gray-400 mb-4">
+                        A brief description of My first project.The technologies used in project is Tailwind and contains My detailed information and Skills.
+                    </p>
+                    <a href="file:///C:/Users/gadik/OneDrive/Desktop/web/.vscode/siva%201/portfilio.html" class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-full transition-colors duration-200">
+                        View Project
+                    </a>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg p-6 transform transition-transform hover:scale-105">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Project:Real Estate Listings</h3>
+                    <p class="text-gray-400 mb-4">
+                        A detailed description of your second project. I develop this project for real time estate issues . Link to a live demo or GitHub repository.
+                    </p>
+                    <a href="file:///C:/Users/gadik/OneDrive/Desktop/web/.vscode/siva%202/index.html" class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-full transition-colors duration-200">
+                        View Project
+                    </a>
+                </div>
+            </div>
+        </section>
+        <section id="projects" class="py-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-400 mb-12">My Certificates</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-gray-800 rounded-xl overflow-hidden shadow-lg p-6 transform transition-transform hover:scale-105">
+                    <h3 class="text-2xl font-semibold text-white mb-2">Cyber Security & Privacy</h3>
+                    <p class="text-gray-400 mb-4">
+                        Achivement for my talent.
+                    </p>
+                    <a href="c:\Users\gadik\OneDrive\Desktop\INTRO_TO_HTML\.vscode\siva 1\Cyber Security and Privacy.pdf" class="inline-block bg-blue-500 hover:bg-blue-600 text-white font-bold py-2 px-4 rounded-full transition-colors duration-200">
+                         View Achivement
+                    </a>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-16">
+            <h2 class="text-3xl sm:text-4xl font-bold text-center text-blue-400 mb-12">Get in Touch</h2>
+            <div class="max-w-md mx-auto text-center">
+                <p class="text-lg text-gray-300 mb-6">
+                    Feel free to reach out to me via phone or email for any inquiries or collaborations.
+                </p>
+                <div class="space-y-2 mb-8">
+                    <p class="text-xl font-semibold text-gray-200">Phone: 6301543121</p>
+                    <p class="text-xl font-semibold text-gray-200">Email: gadikotasivareddy15@gmail.com</p>
+                </div>
+                
+                <!-- Social Links with attractive styling -->
+                <div class="flex flex-wrap justify-center gap-0">
+                    <a href="https://www.linkedin.com/in/gadikota-venkata-siva-reddy-0a1669347" class="social-link linkedin-bg text-white font-bold">
+                       <img src="linkedin.jpg" alt="LinkedIn">
+                    </a>
+                    <a href="https://www.instagram.com/mrsiva.gtoffl/profilecard/?igsh=MWVhM28ybTMzNHUydg==" class="social-link instagram-bg text-white font-bold">
+                       <img src="instagram.jpg" alt="Instagram">
+                    </a>
+                    <a href="https://wa.me/message/WNCFT5Q4PUYZJ1" class="social-link whatsapp-bg text-white font-bold">
+                         <img src="whatsapp.png" alt="WhatsApp">
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 bg-opacity-80 backdrop-filter backdrop-blur-sm p-4 text-center text-gray-400 mt-12">
+        <p> @2025 Gadikota Venkata Siva Reddy. All Rights Reserved.</p>
+    </footer>
+
+    <!-- JavaScript for smooth scrolling -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const navLinks = document.querySelectorAll('nav a[href^="#"]');
+            
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const targetId = link.getAttribute('href');
+                    const targetSection = document.querySelector(targetId);
+
+                    if (targetSection) {
+                        const offsetTop = targetSection.getBoundingClientRect().top + window.pageYOffset - document.querySelector('nav').offsetHeight;
+                        
+                        window.scrollTo({
+                            top: offsetTop,
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
+
+
+
+
+
